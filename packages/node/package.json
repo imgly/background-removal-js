@@ -67,7 +67,7 @@
     "lodash": "~4.17.21",
     "ndarray": "~1.0.19",
     "onnxruntime-node": "1.21.0",
-    "sharp": "~0.32.4",
+    "sharp": "~0.34.5",
     "zod": "^3.23.8"
   },
   "devDependencies": {

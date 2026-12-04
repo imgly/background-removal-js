@@ -1,0 +1,9 @@
+---
+type: Changed
+# type: Added
+# type: Changed
+# type: Removed
+# type: Security
+# private: true
+description: |
+    Load on Windows ARM64: sharp is now 0.34, which needs Node.js 20.9 or later.
