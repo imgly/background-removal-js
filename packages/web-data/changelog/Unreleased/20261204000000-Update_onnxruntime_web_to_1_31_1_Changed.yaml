@@ -1,0 +1,4 @@
+---
+type: Changed
+description: |
+  Ship the onnxruntime-web 1.31.1 runtime files. The WebGPU runtime is now ort-wasm-simd-threaded.asyncify instead of ort-wasm-simd-threaded.jsep.
