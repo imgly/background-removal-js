@@ -41,7 +41,7 @@ async function createOnnxSession(model: any, config: Config) {
 
   // The path inside the resource bundle
   const baseFilePath = useWebGPU
-    ? '/onnxruntime-web/ort-wasm-simd-threaded.jsep'
+    ? '/onnxruntime-web/ort-wasm-simd-threaded.asyncify'
     : '/onnxruntime-web/ort-wasm-simd-threaded';
 
   const wasmPath = await loadAsUrl(`${baseFilePath}.wasm`, config);

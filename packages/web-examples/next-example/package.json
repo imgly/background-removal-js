@@ -14,7 +14,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "@imgly/background-removal": "workspace:*",
-    "onnxruntime-web": "1.21.0"
+    "onnxruntime-web": "1.31.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",

@@ -1,0 +1,4 @@
+---
+type: Changed
+description: |
+  Update onnxruntime-web to 1.31.1. WebGPU now runs on the native WebGPU backend of ONNX Runtime. On a GPU without 16-bit float support, device 'gpu' now fails with an error instead of returning an empty mask.

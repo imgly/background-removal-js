@@ -148,8 +148,8 @@ importers:
         specifier: ~1.0.0
         version: 1.0.19
       onnxruntime-web:
-        specifier: 1.21.0
-        version: 1.21.0
+        specifier: 1.31.1
+        version: 1.31.1
       zod:
         specifier: ^3.23.8
         version: 3.24.2
@@ -200,8 +200,8 @@ importers:
   packages/web-data:
     dependencies:
       onnxruntime-web:
-        specifier: 1.21.0-dev.20250206-d981b153d3
-        version: 1.21.0-dev.20250206-d981b153d3
+        specifier: 1.31.1
+        version: 1.31.1
 
   packages/web-examples/next-example:
     dependencies:
@@ -215,8 +215,8 @@ importers:
         specifier: 15.1.3
         version: 15.1.3(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       onnxruntime-web:
-        specifier: 1.21.0
-        version: 1.21.0
+        specifier: 1.31.1
+        version: 1.31.1
       react:
         specifier: ^19.0.0
         version: 19.0.0
@@ -255,8 +255,8 @@ importers:
         specifier: workspace:*
         version: link:../../web-data
       onnxruntime-web:
-        specifier: 1.21.0
-        version: 1.21.0
+        specifier: 1.31.1
+        version: 1.31.1
       vue:
         specifier: ^3.2.47
         version: 3.5.13(typescript@5.1.6)
@@ -3227,18 +3227,15 @@ packages:
   onnxruntime-common@1.21.0:
     resolution: {integrity: sha512-Q632iLLrtCAVOTO65dh2+mNbQir/QNTVBG3h/QdZBpns7mZ0RYbLRBgGABPbpU9351AgYy7SJf1WaeVwMrBFPQ==}
 
-  onnxruntime-common@1.21.0-dev.20250206-d981b153d3:
-    resolution: {integrity: sha512-TwaE51xV9q2y8pM61q73rbywJnusw9ivTEHAJ39GVWNZqxCoDBpe/tQkh/w9S+o/g+zS7YeeL0I/2mEWd+dgyA==}
+  onnxruntime-common@1.31.1:
+    resolution: {integrity: sha512-F+nnYNiQtmNJ95V6R/isBJqiVpdANCrsMEg1OaF+Bkbl3GAtzWLR7Ng17Ld0QtYtYJyotOHPJzOQn1Y6PLZjpg==}
 
   onnxruntime-node@1.21.0:
     resolution: {integrity: sha512-NeaCX6WW2L8cRCSqy3bInlo5ojjQqu2fD3D+9W5qb5irwxhEyWKXeH2vZ8W9r6VxaMPUan+4/7NDwZMtouZxEw==}
     os: [win32, darwin, linux]
 
-  onnxruntime-web@1.21.0:
-    resolution: {integrity: sha512-adzOe+7uI7lKz6pQNbAsLMQd2Fq5Jhmoxd8LZjJr8m3KvbFyiYyRxRiC57/XXD+jb18voppjeGAjoZmskXG+7A==}
-
-  onnxruntime-web@1.21.0-dev.20250206-d981b153d3:
-    resolution: {integrity: sha512-esDVQdRic6J44VBMFLumYvcGfioMh80ceLmzF1yheJyuLKq/Th8VT2aj42XWQst+2bcWnAhw4IKmRQaqzU8ugg==}
+  onnxruntime-web@1.31.1:
+    resolution: {integrity: sha512-5GeH+bWQ+HxM10z7erGlsWqryrwMbSvm/1tkIsKTT48g0fI19VXVVC435t4t7VsPdSQeS7NmuZPXrQ73k82URw==}
 
   optionator@0.9.4:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
@@ -7523,7 +7520,7 @@ snapshots:
 
   onnxruntime-common@1.21.0: {}
 
-  onnxruntime-common@1.21.0-dev.20250206-d981b153d3: {}
+  onnxruntime-common@1.31.1: {}
 
   onnxruntime-node@1.21.0:
     dependencies:
@@ -7531,21 +7528,12 @@ snapshots:
       onnxruntime-common: 1.21.0
       tar: 7.4.3
 
-  onnxruntime-web@1.21.0:
+  onnxruntime-web@1.31.1:
     dependencies:
       flatbuffers: 25.2.10
       guid-typescript: 1.0.9
       long: 5.3.1
-      onnxruntime-common: 1.21.0
-      platform: 1.3.6
-      protobufjs: 7.4.0
-
-  onnxruntime-web@1.21.0-dev.20250206-d981b153d3:
-    dependencies:
-      flatbuffers: 25.2.10
-      guid-typescript: 1.0.9
-      long: 5.3.1
-      onnxruntime-common: 1.21.0-dev.20250206-d981b153d3
+      onnxruntime-common: 1.31.1
       platform: 1.3.6
       protobufjs: 7.4.0
 

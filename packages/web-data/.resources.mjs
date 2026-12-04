@@ -2,7 +2,7 @@ export default [
   {
     path: '/onnxruntime-web/',
     source:
-      '../../node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.wasm',
+      '../../node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.asyncify.wasm',
     mime: 'application/wasm'
   },
   {
@@ -14,7 +14,7 @@ export default [
   {
     path: '/onnxruntime-web/',
     source:
-      '../../node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.mjs',
+      '../../node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.asyncify.mjs',
     mime: 'text/javascript'
   },
   {
